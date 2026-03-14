@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+*.db
+coverage/
+test-scanner.db
